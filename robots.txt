@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pspropertyco.netlify.app/sitemap.xml
